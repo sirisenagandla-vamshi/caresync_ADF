@@ -1,0 +1,10 @@
+{
+	"name": "LinkedService_ADLS",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncstorage2026.dfs.core.windows.net/"
+		}
+	}
+}
