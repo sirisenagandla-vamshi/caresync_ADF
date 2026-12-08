@@ -143,15 +143,15 @@
 				"typeProperties": {
 					"notebookPath": "/Users/sirisenagandlavamshi@gmail.com/caresync_repo/caresync_Databricks/Landing_Source_To_Bronze",
 					"baseParameters": {
-						"Source System": {
+						"source_system": {
 							"value": "@activity('Read Table Details').output.firstRow.source_system",
 							"type": "Expression"
 						},
-						"Table Name": {
+						"table_name": {
 							"value": "@activity('Read Table Details').output.firstRow.bronze_table_name",
 							"type": "Expression"
 						},
-						"Landing Timestamp": {
+						"landing_timestamp": {
 							"value": "@variables('start_time')",
 							"type": "Expression"
 						}
@@ -184,11 +184,11 @@
 				"typeProperties": {
 					"notebookPath": "/Users/sirisenagandlavamshi@gmail.com/caresync_repo/caresync_Databricks/Bronze_To_Silver",
 					"baseParameters": {
-						"Table Name": {
+						"table_name": {
 							"value": "@activity('Read Table Details').output.firstRow.silver_table_name",
 							"type": "Expression"
 						},
-						"Landing Timestamp": {
+						"landing_timestamp": {
 							"value": "@variables('start_time')",
 							"type": "Expression"
 						}
