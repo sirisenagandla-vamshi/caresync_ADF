@@ -5,6 +5,8 @@
 			{
 				"name": "TestLookup",
 				"type": "Lookup",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
@@ -34,6 +36,8 @@
 			{
 				"name": "ForEach1",
 				"type": "ForEach",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "TestLookup",
@@ -70,7 +74,10 @@
 								"scripts": [
 									{
 										"type": "Query",
-										"text": "SELECT @{item().table_id} AS table_id;"
+										"text": {
+											"value": "SELECT @{item().table_id} AS table_id;",
+											"type": "Expression"
+										}
 									}
 								],
 								"scriptBlockExecutionTimeout": "02:00:00"
@@ -98,7 +105,10 @@
 								},
 								"waitOnCompletion": true,
 								"parameters": {
-									"table_id": "@item().table_id",
+									"table_id": {
+										"value": "@item().table_id",
+										"type": "Expression"
+									},
 									"adf_run_id": "a1"
 								}
 							}
