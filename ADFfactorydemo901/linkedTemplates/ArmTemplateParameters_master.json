@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADFfactorydemo901"
+		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1207-163503-4b660o7v"
+		},
+		"LS_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://caresync-keyvault01.vault.azure.net/"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "caresync-server-pipeline.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "sql-db-caresync-pipeline"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "vamshi-server-caresync"
+		},
+		"LS_Postgres_properties_typeProperties_server": {
+			"value": "ep-green-shape-bicnwngb-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_Postgres_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_Postgres_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LinkedService_ADLS_properties_typeProperties_url": {
+			"value": "https://caresyncstorage2026.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
