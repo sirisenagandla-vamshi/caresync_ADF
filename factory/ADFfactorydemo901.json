@@ -1,0 +1,12 @@
+{
+	"name": "ADFfactorydemo901",
+	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "vamshilucky1450@gmail.com"
+			}
+		}
+	},
+	"location": "eastus"
+}
