@@ -4,6 +4,7 @@
 		"activities": [
 			{
 				"name": "Read source table list",
+				"description": "Reading the  table id from azure sql database.",
 				"type": "Lookup",
 				"dependsOn": [],
 				"policy": {
