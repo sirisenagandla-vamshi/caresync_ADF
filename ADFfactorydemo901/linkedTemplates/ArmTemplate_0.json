@@ -1697,7 +1697,7 @@
 						"userProperties": [],
 						"typeProperties": {
 							"pipeline": {
-								"referenceName": "PL_Silver_To_Gold",
+								"referenceName": "PL_Send_Email",
 								"type": "PipelineReference"
 							},
 							"waitOnCompletion": true,
@@ -1717,7 +1717,8 @@
 			},
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/pipelines/PL_Source_To_Silver_main')]",
-				"[concat(variables('factoryId'), '/pipelines/PL_Silver_To_Gold')]"
+				"[concat(variables('factoryId'), '/pipelines/PL_Silver_To_Gold')]",
+				"[concat(variables('factoryId'), '/pipelines/PL_Send_Email')]"
 			]
 		}
 	]
