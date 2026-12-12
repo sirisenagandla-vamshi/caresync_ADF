@@ -100,7 +100,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"pipeline": {
-						"referenceName": "PL_Silver_To_Gold",
+						"referenceName": "PL_Send_Email",
 						"type": "PipelineReference"
 					},
 					"waitOnCompletion": true,
