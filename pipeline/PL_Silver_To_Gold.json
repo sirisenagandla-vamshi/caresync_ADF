@@ -136,7 +136,7 @@
 							"userProperties": [],
 							"typeProperties": {
 								"notebookPath": {
-									"value": "/Users/sirisenagandlavamshi@gmail.com/Gold/NB_@{item().gold_table_name}",
+									"value": "/Users/sirisenagandlavamshi@gmail.com/caresync_repo/caresync_Databricks/Gold/NB_@{item().gold_table_name}",
 									"type": "Expression"
 								}
 							},
